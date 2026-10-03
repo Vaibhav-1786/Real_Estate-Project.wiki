@@ -1,7 +1,39 @@
-- Public portal: property listings/search/filter/compare, galleries, wishlist, EMI/investment calculator, market intelligence, experts, lead capture and WhatsApp contact.
+## Public Property Portal
 
-- Customer portal: passwordless mobile OTP, lead/inquiry status, sales-team messaging and document upload/download.
+- Residential, Commercial, Agricultural and Luxury property listings
+- Search, filters and comparison
+- Property detail pages with image galleries
+- Wishlist and recently viewed behavior
+- EMI / investment calculator
+- Market intelligence and pricing trends
+- Experts directory for builders, engineers and designers
+- Lead capture through contact, callback and site-visit flows
+- WhatsApp contact widget
 
-- Admin/CRM: role-based dashboard, property CRUD/media, leads/inquiries, builders/experts, CRM notes/follow-ups, notifications, templates, market data, users and analytics.
+## Customer Portal
 
-- Analytics: ROI calculator, recommendations, market intelligence and ownership journey.
+- Passwordless OTP login using an existing lead/inquiry mobile number
+- View own leads and inquiry status
+- Sales-team messaging per record
+- Document upload/download per record
+
+## Admin / CRM
+
+- `super_admin`, `admin` and `agent` roles
+- Property CRUD and media management
+- Lead/inquiry pipeline
+- Spam and status tracking
+- Builders and expert directories
+- CRM notes, follow-ups and customer detail panel
+- Notifications
+- Email/CSV templates
+- Market data management
+- User management for super admin
+- Analytics dashboard
+
+## Analytics Service
+
+- ROI calculations
+- Property recommendations
+- Market intelligence
+- Ownership journey milestones
