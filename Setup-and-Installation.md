@@ -1,15 +1,57 @@
-## General prerequisites
+## Prerequisites
 
-Install the runtime/tooling listed in [[Tech-Stack]] and the repository README.
+- Node.js 18+
+- Python 3.11+
+- MySQL 8 or MariaDB 10.6+
 
-## Configuration
+## 1. Database
 
-Create the documented `.env` files from the supplied `.env.example` files. Never commit real credentials.
+```bash
+mysql -u root -p < database/schema.sql
+```
 
-## Database
+Apply the repository migration files in the documented order, then generate/load seed data:
 
-Apply the repository database schema and migrations/seeds in the order documented in the main README.
+```bash
+python3 database/gen_seed.py
+mysql -u root -p iconic_estates_india < database/seed.sql
+```
 
-## Services
+## 2. Node API
 
-Install backend dependencies, start the API/realtime/analytics services required by the project, then install frontend dependencies and run the frontend development server.
+```bash
+cd backend-node
+cp .env.example .env
+npm install
+npm run dev
+```
+
+API default: `http://localhost:5000`
+
+Health check: `GET /health`
+
+## 3. Python analytics
+
+```bash
+cd backend-python
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+uvicorn main:app --reload --port 8000
+```
+
+Analytics default: `http://localhost:8000`
+
+Docs: `http://localhost:8000/docs`
+
+## 4. Frontend
+
+```bash
+cd frontend
+npm install
+npm start
+```
+
+Frontend default: `http://localhost:3000`
+
+The CRA proxy sends `/api/*` requests to the Node API.
