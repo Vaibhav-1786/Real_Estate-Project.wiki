@@ -1,0 +1,4 @@
+- Keep `.env` files and secrets out of Git.
+- Use server-side authorization for protected operations.
+- Keep payment/API credentials on the backend.
+- Use the security controls already documented and implemented in the repository.
